@@ -19,7 +19,7 @@ Table of Contents:
 
 ### Pusher ###
 
-* Create an account on [Pusher](https://dashboard.pusher.com/accounts/sign_up), then create a Channels app. Go to the "Keys" page for that app, and make a note of your `app_id`, `key`, `secret` and `cluster`.
+* Create an account on [Pusher](https://dashboard.pusher.com/accounts/sign_up), then create a `Channels app`. Go to the "Keys" page for that app, and make a note of your `app_id`, `key`, `secret` and `cluster`.
 
 ### Windows Service ###
 
