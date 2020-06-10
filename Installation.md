@@ -27,7 +27,9 @@ Table of Contents:
 * Run `Spacearr.Windows.Service-x86-1.0.0.x.msi`.
 * Follow the installation process and fill in the settings as prompted (the [Pusher settings](#pusher) was created above).
 
-`Spacearr Windows Service` is now installed as a service set to auto start, check that it is running by opening the Services tab in Task Manager. If it is not running, find `Spacearr Windows Service`, right click and choose "Start"
+`Spacearr Windows Service` is now installed as a service set to auto start, check that it is running by opening the Services tab in Task Manager. If it is not running, find `Spacearr Windows Service`, right click and choose "Start".
+
+You will need a new [Pusher](https://pusher.com/) setting for each computer that you are installing the service on.
 
 ### Worker Service Windows ###
 
@@ -35,7 +37,9 @@ Table of Contents:
 * Run `Spacearr.WorkerService.Windows-x86-1.0.0.x.msi`.
 * Follow the installation process and fill in the settings as prompted (the [Pusher settings](#pusher) was created above).
 
-`Spacearr Worker Service Windows` is now installed as a service set to auto start, check that it is running by opening the Services tab in Task Manager. If it is not running, find `Spacearr Worker Service Windows`, right click and choose "Start"
+`Spacearr Worker Service Windows` is now installed as a service set to auto start, check that it is running by opening the Services tab in Task Manager. If it is not running, find `Spacearr Worker Service Windows`, right click and choose "Start".
+
+You will need a new [Pusher](https://pusher.com/) setting for each computer that you are installing the service on.
 
 ### UWP ###
 
