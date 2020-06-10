@@ -54,6 +54,8 @@ To add a new setting click on the [[images/add_button_android.png]] _add button_
 
 When done entering the setting, press the [[images/save_cancel_button_android.png]] _save button_ or _cancel button_ to save or cancel the setting.
 
+You will need to add a `New Setting` for each computer which will have its own [Pusher](https://pusher.com/) setting.
+
 ## UWP
 
 To change the UWP app settings, click on the [[images/hamburger_menu_uwp.png]] _hamburger menu_ to see the below `Settings`.
@@ -69,3 +71,5 @@ To add a new setting click on the [[images/ellipses_uwp.png]] _ellipses_ and the
 [[images/new_setting_uwp.png]]
 
 When done entering the setting, press the [[images/save_cancel_button_uwp.png]] _save button_ or _cancel button_ to save or cancel the setting.
+
+You will need to add a `New Setting` for each computer which will have its own [Pusher](https://pusher.com/) setting.
