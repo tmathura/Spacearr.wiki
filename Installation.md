@@ -21,16 +21,6 @@ Table of Contents:
 
 * Create an account on [Pusher](https://dashboard.pusher.com/accounts/sign_up), then create a `Channels app`. Go to the "Keys" page for that app, and make a note of your `app_id`, `key`, `secret` and `cluster`.
 
-### Windows Service ###
-
-* Download the desired [release](https://github.com/tmathura/Spacearr/releases).
-* Run `Spacearr.Windows.Service-x86-1.0.0.x.msi`.
-* Follow the installation process and fill in the settings as prompted (the [Pusher settings](#pusher) was created above).
-
-`Spacearr Windows Service` is now installed as a service set to auto start, check that it is running by opening the Services tab in Task Manager. If it is not running, find `Spacearr Windows Service`, right click and choose "Start".
-
-You will need a new [Pusher](https://pusher.com/) setting for each computer that you are installing the service on.
-
 ### Worker Service Windows ###
 
 * Download the desired [release](https://github.com/tmathura/Spacearr/releases).

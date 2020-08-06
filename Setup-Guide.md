@@ -30,10 +30,6 @@ This setting is from [Pusher](https://pusher.com/) when [creating an account](ht
 
 This setting is from [Pusher](https://pusher.com/) when [creating an account](https://dashboard.pusher.com/accounts/sign_up) and creating a `Channels app`. You get it by going to the "Keys" page for that app, and it is the `cluster`.
 
-## Windows Service
-
-To change the service settings, navigate to the application installation directory. Then alter the `appsettings.json` file as desired, when done restart the service by opening the Services tab in Task Manager and find `Spacearr Windows Service`, right click and choose "Restart".
-
 ## Worker Service Windows
 
 To change the service settings, navigate to the application installation directory. Then alter the `appsettings.json` file as desired, when done restart the service by opening the Services tab in Task Manager and find `Spacearr Worker Service Windows`, right click and choose "Restart".
