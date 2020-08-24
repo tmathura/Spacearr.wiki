@@ -12,7 +12,6 @@ Some of these instructions have been created or maintained by users from those s
 
 Table of Contents:
 * [Pusher](#pusher)
-* [Windows Service](#windows-service)
 * [Worker Service Windows](#worker-service-Windows)
 * [UWP](#uwp)
 * [Android](#android)
@@ -43,4 +42,4 @@ You will need a new [Pusher](https://pusher.com/) setting for each computer that
 * Download the desired [release](https://github.com/tmathura/Spacearr/releases).
 * Before installing, make sure you can install apps from `Unknown Sources`.
 > Go to Menu > Settings > Security > and check `Unknown Sources` to allow your phone to install apps from sources other than the Google Play Store.
-* Install the `com.Spacearr.Android-Signed-1.0.0.123.apk` file onto your desired Android phone.
+* Install the `com.Spacearr.Android-Signed-1.0.0.x.apk` file onto your desired Android phone.
